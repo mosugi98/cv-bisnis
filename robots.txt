@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /terima-kasih.html
 
 Sitemap: https://mohsuprayogi.com/sitemap.xml
