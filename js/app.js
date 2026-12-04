@@ -69,6 +69,14 @@ export function renderProducts(doc, container, products, onBuy) {
 
 const planLabel = (pl) => `${pl.months} bulan, ${rupiah(pl.price_idr)}`;
 
+// Hemat dibanding membeli paket 1 bulan berulang kali. 0 bila tidak ada paket 1 bulan atau tidak lebih murah.
+function savingPercent(plans, pl) {
+  const one = plans.find((p) => p.months === 1);
+  if (!one || pl.months <= 1) return 0;
+  const full = one.price_idr * pl.months;
+  return full > pl.price_idr ? Math.round((1 - pl.price_idr / full) * 100) : 0;
+}
+
 export function renderBuyForm(doc, box, product, { api, fetchImpl, go }) {
   box.textContent = "";
   box.appendChild(el(doc, "h3", `Beli ${product.name}`));
@@ -87,6 +95,8 @@ export function renderBuyForm(doc, box, product, { api, fetchImpl, go }) {
     radios.push(r);
     label.appendChild(r);
     label.appendChild(el(doc, "span", planLabel(pl)));
+    const pct = savingPercent(product.plans, pl);
+    if (pct > 0) label.appendChild(el(doc, "span", `Hemat ${pct}%`, "save"));
     plans.appendChild(label);
   }
   form.appendChild(plans);

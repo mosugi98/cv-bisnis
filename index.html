@@ -15,16 +15,27 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="wrap bio">
-  <img src="img/foto.jpg" alt="Foto dr. Moh. Suprayogi" width="112" height="112">
-  <h1>dr. Moh. Suprayogi</h1>
-  <p>Dokter umum dan verifikator internal casemix di RSUD Dompu. Saya membuat aplikasi kecil yang menghemat waktu kerja sehari-hari.</p>
-  <nav class="bio-links" aria-label="Pintasan">
-    <a class="btn primary" href="#produk">Lihat aplikasi</a>
-    <a class="btn" href="#tentang">Tentang saya</a>
-    <a class="btn" href="https://wa.me/6282359141160">WhatsApp</a>
-  </nav>
+<header class="hero">
+  <div class="wrap bio">
+    <img src="img/foto.jpg" alt="Foto dr. Moh. Suprayogi" width="148" height="148">
+    <div>
+      <h1>dr. Moh. Suprayogi</h1>
+      <p>Dokter umum dan verifikator internal casemix di RSUD Dompu. Saya membuat aplikasi kecil yang menghemat waktu kerja sehari-hari.</p>
+      <nav class="bio-links" aria-label="Pintasan">
+        <a class="btn primary" href="#produk">Lihat aplikasi</a>
+        <a class="btn" href="#tentang">Tentang saya</a>
+        <a class="btn" href="https://wa.me/6282359141160">WhatsApp</a>
+      </nav>
+    </div>
+  </div>
 </header>
+
+<ul class="trust" aria-label="Jaminan pembelian">
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pembayaran otomatis</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Unduh langsung setelah lunas</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Coba 3 hari di aplikasi</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Refund 7 hari bila belum diaktifkan</li>
+</ul>
 
 <main class="wrap">
   <section id="produk" aria-labelledby="judul-produk">
@@ -34,6 +45,15 @@
     </div>
     <div id="beli" hidden aria-live="polite"></div>
     <p class="muted small">Pembayaran lewat payment gateway. Setelah lunas Anda langsung mendapat kode pesanan dan tautan unduhan. Satu lisensi berlaku untuk 1 komputer. Baca <a href="syarat.html">syarat dan ketentuan</a>, <a href="kebijakan.html">kebijakan pengembalian dana</a>, dan <a href="privasi.html">kebijakan privasi</a>.</p>
+  </section>
+
+  <section id="cara" aria-labelledby="judul-cara">
+    <h2 id="judul-cara">Cara membeli</h2>
+    <ol class="steps">
+      <li><strong>Pilih paket dan bayar</strong>Isi nama dan email, lalu bayar lewat halaman pembayaran.</li>
+      <li><strong>Unduh aplikasi</strong>Setelah lunas, kode pesanan dan tautan unduhan langsung tampil.</li>
+      <li><strong>Aktifkan dengan kode pesanan</strong>Masukkan kode di dalam aplikasi untuk memulai lisensi.</li>
+    </ol>
   </section>
 
   <section id="tentang" aria-labelledby="judul-tentang">
